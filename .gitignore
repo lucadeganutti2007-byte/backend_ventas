@@ -1,0 +1,16 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Variables de entorno / secretos
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs / cache
+*.log
+.pytest_cache/
